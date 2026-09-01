@@ -62,11 +62,11 @@ async def process_label(files: List[UploadFile] = File(...)):
             })
 
         print(f"🤖 [5] Calling Groq API with {len(files)} image(s)...")
-        print(f"   [5] Model: qwen/qwen3.6-27b")
+        print(f"   [5] Model: qwen")
         print(f"   [5] API Key set: {bool(GROQ_API_KEY)}")
         
         response = client.chat.completions.create(
-            model="qwen/qwen3.6-27b",
+            model="qwen/qwen3.8-27b",
             messages=[
                 {
                     "role": "system",
