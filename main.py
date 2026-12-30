@@ -1,6 +1,6 @@
 # VisionVine
 # Aug 2026
-# Shadi Kabajah
+# S. Kabajah
 # skabajah@icloud.com
 # skabajah.github.io
 

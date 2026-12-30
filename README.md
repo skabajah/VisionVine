@@ -5,7 +5,7 @@
 
 ## Author, Date & Live Demo
 
-- **Author:** Shadi Kabajah
+- **Author:** S. Kabajah
 - **Email:** skabajah@icloud.com
 - **Date:** August 7, 2026
 - **Live Demo:** [https://visionvine.onrender.com](https://visionvine.onrender.com)
@@ -148,4 +148,4 @@ visionvine/
 
 ## License
 
-All Rights Reserved © Shadi Kabajah
+All Rights Reserved © S. Kabajah
